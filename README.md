@@ -1,6 +1,6 @@
 # dear-ai-models
 
-I modelli AI locali di [dear client](https://github.com/NewModelsTeam), il client per database.
+I modelli AI locali di [dear client](https://github.com/DearLabs), il client per database.
 Questo repository contiene solo i pesi dei modelli, nelle release: niente codice.
 
 ## dear-ai-sql-1
